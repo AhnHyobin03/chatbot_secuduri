@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-community
+chromadb
+sentence-transformers
+torch
+pypdf
+python-dotenv
+langchain-openai
+langchain-teddynote
+langchain-community
+Chroma
